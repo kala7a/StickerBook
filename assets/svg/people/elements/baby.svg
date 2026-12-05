@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 37 119.5 157.5">
+  <ellipse cx="76" cy="178" rx="17" ry="11" transform="rotate(-15 76 178)" fill="#BEE7F7" stroke="#4FC3E8" stroke-width="3"/>
+  <ellipse cx="124" cy="178" rx="17" ry="11" transform="rotate(15 124 178)" fill="#BEE7F7" stroke="#4FC3E8" stroke-width="3"/>
+  <ellipse cx="100" cy="150" rx="34" ry="30" fill="#BEE7F7" stroke="#4FC3E8" stroke-width="3"/>
+  <polygon points="100.0,146.0 102.6,152.4 109.5,152.9 104.3,157.4 105.9,164.1 100.0,160.5 94.1,164.1 95.7,157.4 90.5,152.9 97.4,152.4" fill="#FFD54A" stroke="#E8A83A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M140 150 L152 126" stroke="#F26FA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="155" cy="120" r="10" fill="#FFD54A" stroke="#E8A83A" stroke-width="2.5"/>
+  <circle cx="152" cy="117" r="2" fill="#F26FA6"/><circle cx="158" cy="122" r="2" fill="#4FC3E8"/>
+  <ellipse cx="68" cy="140" rx="9" ry="15" transform="rotate(30 68 140)" fill="#BEE7F7" stroke="#4FC3E8" stroke-width="3"/>
+  <ellipse cx="132" cy="140" rx="9" ry="15" transform="rotate(-30 132 140)" fill="#BEE7F7" stroke="#4FC3E8" stroke-width="3"/>
+  <circle cx="61" cy="151" r="8" fill="#FFDFC0"/><circle cx="139" cy="151" r="8" fill="#FFDFC0"/>
+  <circle cx="100" cy="94" r="36" fill="#FFDFC0"/>
+  <path d="M100 59 Q91 50 97 44 Q105 39 108 47 Q109 54 102 54" stroke="#C99A2E" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="88" cy="98" rx="7.5" ry="8.5" fill="#FFFFFF"/><ellipse cx="112" cy="98" rx="7.5" ry="8.5" fill="#FFFFFF"/>
+  <circle cx="89" cy="100" r="4.6" fill="#3A2A20"/><circle cx="113" cy="100" r="4.6" fill="#3A2A20"/>
+  <circle cx="91" cy="96.5" r="1.5" fill="#FFFFFF"/><circle cx="115" cy="96.5" r="1.5" fill="#FFFFFF"/>
+  <circle cx="74" cy="109" r="6" fill="#F6A0A0" opacity="0.6"/><circle cx="126" cy="109" r="6" fill="#F6A0A0" opacity="0.6"/>
+  <circle cx="100" cy="107" r="1.8" fill="#E8B48A"/>
+  <path d="M93 113 Q100 121 107 113 Z" fill="#D9706A"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42.5 45 115 154">
+  <path d="M88 176 L88 192 M80 194 L88 190 L96 194 M112 176 L112 192 M104 194 L112 190 L120 194" stroke="#F0892A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="142" rx="42" ry="40" fill="#E39B54" stroke="#B86E2C" stroke-width="4"/>
+  <ellipse cx="100" cy="152" rx="24" ry="22" fill="#F5C08A"/>
+  <ellipse cx="60" cy="140" rx="12" ry="22" transform="rotate(15 60 140)" fill="#C9803E" stroke="#B86E2C" stroke-width="3"/>
+  <ellipse cx="140" cy="140" rx="12" ry="22" transform="rotate(-15 140 140)" fill="#C9803E" stroke="#B86E2C" stroke-width="3"/>
+  <circle cx="90" cy="62" r="8" fill="#E23B5E"/><circle cx="100" cy="57" r="9" fill="#E23B5E"/><circle cx="110" cy="62" r="8" fill="#E23B5E"/>
+  <ellipse cx="100" cy="92" rx="30" ry="28" fill="#E39B54" stroke="#B86E2C" stroke-width="4"/>
+  <circle cx="89" cy="88" r="5" fill="#2B2530"/>
+  <circle cx="90.8" cy="86.1" r="1.8" fill="#FFFFFF"/>
+  <circle cx="111" cy="88" r="5" fill="#2B2530"/>
+  <circle cx="112.8" cy="86.1" r="1.8" fill="#FFFFFF"/>
+  <circle cx="80" cy="98" r="4.5" fill="#F6A0A0" opacity="0.55"/><circle cx="120" cy="98" r="4.5" fill="#F6A0A0" opacity="0.55"/>
+  <path d="M92 99 L108 99 L100 111 Z" fill="#F5B027" stroke="#D98E14" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="116" rx="5" ry="7" fill="#E23B5E"/>
+</svg>

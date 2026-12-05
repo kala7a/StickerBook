@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 43 136.5 153.5">
+  <path d="M128 170 Q170 172 166 140 Q164 122 150 126 Q142 130 148 138" stroke="#8A5A36" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 170 Q170 172 166 140 Q164 122 150 126 Q142 130 148 138" stroke="#B8814E" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="154" rx="32" ry="30" fill="#B8814E" stroke="#8A5A36" stroke-width="4"/>
+  <ellipse cx="100" cy="160" rx="18" ry="20" fill="#F0D2A8"/>
+  <ellipse cx="84" cy="184" rx="12" ry="8" fill="#B8814E" stroke="#8A5A36" stroke-width="3"/>
+  <ellipse cx="116" cy="184" rx="12" ry="8" fill="#B8814E" stroke="#8A5A36" stroke-width="3"/>
+  <circle cx="60" cy="86" r="16" fill="#B8814E" stroke="#8A5A36" stroke-width="4"/><circle cx="60" cy="86" r="9" fill="#F0D2A8"/>
+  <circle cx="140" cy="86" r="16" fill="#B8814E" stroke="#8A5A36" stroke-width="4"/><circle cx="140" cy="86" r="9" fill="#F0D2A8"/>
+  <circle cx="100" cy="86" r="38" fill="#B8814E" stroke="#8A5A36" stroke-width="4"/>
+  <path d="M100 72 Q86 58 76 70 Q68 84 78 96 Q76 114 100 118 Q124 114 122 96 Q132 84 124 70 Q114 58 100 72 Z" fill="#F0D2A8"/>
+  <circle cx="88" cy="84" r="5.5" fill="#2B2530"/>
+  <circle cx="89.9" cy="81.9" r="2.0" fill="#FFFFFF"/>
+  <circle cx="112" cy="84" r="5.5" fill="#2B2530"/>
+  <circle cx="113.9" cy="81.9" r="2.0" fill="#FFFFFF"/>
+  <circle cx="96" cy="98" r="2" fill="#8A5A36"/><circle cx="104" cy="98" r="2" fill="#8A5A36"/>
+  <path d="M88 104 Q100 114 112 104" stroke="#2B2530" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80" cy="100" r="4.5" fill="#F6A0A0" opacity="0.55"/><circle cx="120" cy="100" r="4.5" fill="#F6A0A0" opacity="0.55"/>
+  <path d="M116 150 Q146 154 160 124 Q162 118 157 119 Q146 142 118 142 Z" fill="#FFD54A" stroke="#E8A83A" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="158" cy="120" r="2.5" fill="#8A5A36"/>
+  <ellipse cx="120" cy="146" rx="8" ry="7" fill="#B8814E" stroke="#8A5A36" stroke-width="2.5"/>
+</svg>

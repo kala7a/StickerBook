@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="49.5 40.5 101 152">
+  <rect x="82" y="166" width="11" height="22" rx="4" fill="#4A4A58"/><rect x="107" y="166" width="11" height="22" rx="4" fill="#4A4A58"/>
+  <circle cx="70" cy="140" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="80" cy="124" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="100" cy="118" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="120" cy="124" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="130" cy="140" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="128" cy="160" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="112" cy="172" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="88" cy="172" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="72" cy="160" r="16" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="100" cy="146" r="30" fill="#FFF8EC"/>
+  <ellipse cx="68" cy="86" rx="14" ry="6" transform="rotate(20 68 86)" fill="#4A4A58"/>
+  <ellipse cx="132" cy="86" rx="14" ry="6" transform="rotate(-20 132 86)" fill="#4A4A58"/>
+  <ellipse cx="100" cy="92" rx="26" ry="30" fill="#4A4A58"/>
+  <circle cx="86" cy="64" r="11" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="114" cy="64" r="11" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="100" cy="58" r="13" fill="#FFF8EC" stroke="#CDBFA5" stroke-width="3"/>
+  <circle cx="90" cy="88" r="7" fill="#FFFFFF"/><circle cx="110" cy="88" r="7" fill="#FFFFFF"/>
+  <circle cx="91" cy="89" r="4.2" fill="#2B2530"/>
+  <circle cx="92.5" cy="87.4" r="1.5" fill="#FFFFFF"/>
+  <circle cx="111" cy="89" r="4.2" fill="#2B2530"/>
+  <circle cx="112.5" cy="87.4" r="1.5" fill="#FFFFFF"/>
+  <ellipse cx="100" cy="104" rx="4" ry="2.5" fill="#2B2530"/>
+  <path d="M94 109 Q100 114 106 109" stroke="#CFCFD6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="82" cy="100" r="4" fill="#F6A0A0" opacity="0.7"/><circle cx="118" cy="100" r="4" fill="#F6A0A0" opacity="0.7"/>
+</svg>
