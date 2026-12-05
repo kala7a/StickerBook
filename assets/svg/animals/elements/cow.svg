@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 25.5 124 171">
+  <ellipse cx="100" cy="152" rx="38" ry="34" fill="#FFFFFF" stroke="#6B6F80" stroke-width="4"/>
+  <ellipse cx="80" cy="146" rx="10" ry="8" transform="rotate(-20 80 146)" fill="#2B2530"/>
+  <ellipse cx="122" cy="162" rx="9" ry="7" transform="rotate(15 122 162)" fill="#2B2530"/>
+  <ellipse cx="116" cy="138" rx="6" ry="5" fill="#2B2530"/>
+  <ellipse cx="82" cy="184" rx="12" ry="8" fill="#5C4A3E" stroke="#3A2F28" stroke-width="3"/>
+  <ellipse cx="118" cy="184" rx="12" ry="8" fill="#5C4A3E" stroke="#3A2F28" stroke-width="3"/>
+  <path d="M70 124 Q100 132 130 124 L130 130 Q100 138 70 130 Z" fill="#8A5A2B"/>
+  <path d="M93 132 L107 132 L110 146 Q100 150 90 146 Z" fill="#FFD54A" stroke="#E8A83A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M70 56 Q58 42 64 30 Q72 44 82 52 Z" fill="#F5E6C8" stroke="#C9B48A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M130 56 Q142 42 136 30 Q128 44 118 52 Z" fill="#F5E6C8" stroke="#C9B48A" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="58" cy="72" rx="16" ry="8" transform="rotate(-20 58 72)" fill="#FFFFFF" stroke="#6B6F80" stroke-width="3"/>
+  <ellipse cx="142" cy="72" rx="16" ry="8" transform="rotate(20 142 72)" fill="#FFFFFF" stroke="#6B6F80" stroke-width="3"/>
+  <ellipse cx="58" cy="72" rx="8" ry="4" transform="rotate(-20 58 72)" fill="#F7B6C2"/>
+  <ellipse cx="142" cy="72" rx="8" ry="4" transform="rotate(20 142 72)" fill="#F7B6C2"/>
+  <ellipse cx="100" cy="84" rx="38" ry="36" fill="#FFFFFF" stroke="#6B6F80" stroke-width="4"/>
+  <ellipse cx="118" cy="62" rx="13" ry="10" transform="rotate(15 118 62)" fill="#2B2530"/>
+  <circle cx="84" cy="82" r="6.5" fill="#2B2530"/>
+  <circle cx="86.3" cy="79.5" r="2.3" fill="#FFFFFF"/>
+  <circle cx="116" cy="82" r="6.5" fill="#2B2530"/>
+  <circle cx="118.3" cy="79.5" r="2.3" fill="#FFFFFF"/>
+  <ellipse cx="100" cy="106" rx="28" ry="18" fill="#F7B6C2" stroke="#D98096" stroke-width="3"/>
+  <ellipse cx="90" cy="104" rx="3.5" ry="5" fill="#B5475E"/>
+  <ellipse cx="110" cy="104" rx="3.5" ry="5" fill="#B5475E"/>
+  <path d="M92 115 Q100 119 108 115" stroke="#B5475E" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

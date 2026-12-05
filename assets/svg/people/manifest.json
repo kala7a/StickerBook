@@ -1,0 +1,32 @@
+{
+  "id": "people",
+  "label": "People",
+  "backgrounds": [
+    {"id": "park", "label": "Park", "src": "assets/svg/people/backgrounds/park.svg"},
+    {"id": "city", "label": "City", "src": "assets/svg/people/backgrounds/city.svg"},
+    {"id": "classroom", "label": "Classroom", "src": "assets/svg/people/backgrounds/classroom.svg"},
+    {"id": "home", "label": "Home", "src": "assets/svg/people/backgrounds/home.svg"}
+  ],
+  "elements": [
+    {"id": "boy", "label": "Boy", "src": "assets/svg/people/elements/boy.svg", "defaultWidth": 84, "defaultHeight": 136},
+    {"id": "girl", "label": "Girl", "src": "assets/svg/people/elements/girl.svg", "defaultWidth": 88, "defaultHeight": 125},
+    {"id": "baby", "label": "Baby", "src": "assets/svg/people/elements/baby.svg", "defaultWidth": 90, "defaultHeight": 118},
+    {"id": "mom", "label": "Mom", "src": "assets/svg/people/elements/mom.svg", "defaultWidth": 80, "defaultHeight": 125},
+    {"id": "dad", "label": "Dad", "src": "assets/svg/people/elements/dad.svg", "defaultWidth": 99, "defaultHeight": 128},
+    {"id": "grandma", "label": "Grandma", "src": "assets/svg/people/elements/grandma.svg", "defaultWidth": 97, "defaultHeight": 137},
+    {"id": "grandpa", "label": "Grandpa", "src": "assets/svg/people/elements/grandpa.svg", "defaultWidth": 84, "defaultHeight": 120},
+    {"id": "teacher", "label": "Teacher", "src": "assets/svg/people/elements/teacher.svg", "defaultWidth": 112, "defaultHeight": 125},
+    {"id": "doctor", "label": "Doctor", "src": "assets/svg/people/elements/doctor.svg", "defaultWidth": 99, "defaultHeight": 127},
+    {"id": "firefighter", "label": "Firefighter", "src": "assets/svg/people/elements/firefighter.svg", "defaultWidth": 114, "defaultHeight": 135},
+    {"id": "police", "label": "Police", "src": "assets/svg/people/elements/police.svg", "defaultWidth": 86, "defaultHeight": 131},
+    {"id": "chef", "label": "Chef", "src": "assets/svg/people/elements/chef.svg", "defaultWidth": 98, "defaultHeight": 150},
+    {"id": "astronaut", "label": "Astronaut", "src": "assets/svg/people/elements/astronaut.svg", "defaultWidth": 86, "defaultHeight": 129},
+    {"id": "farmer", "label": "Farmer", "src": "assets/svg/people/elements/farmer.svg", "defaultWidth": 103, "defaultHeight": 133},
+    {"id": "artist", "label": "Artist", "src": "assets/svg/people/elements/artist.svg", "defaultWidth": 124, "defaultHeight": 140},
+    {"id": "soccer-player", "label": "Soccer Player", "src": "assets/svg/people/elements/soccer-player.svg", "defaultWidth": 88, "defaultHeight": 129},
+    {"id": "ballerina", "label": "Ballerina", "src": "assets/svg/people/elements/ballerina.svg", "defaultWidth": 106, "defaultHeight": 136},
+    {"id": "pirate", "label": "Pirate", "src": "assets/svg/people/elements/pirate.svg", "defaultWidth": 110, "defaultHeight": 135},
+    {"id": "superhero", "label": "Superhero", "src": "assets/svg/people/elements/superhero.svg", "defaultWidth": 89, "defaultHeight": 129},
+    {"id": "builder", "label": "Builder", "src": "assets/svg/people/elements/builder.svg", "defaultWidth": 108, "defaultHeight": 134}
+  ]
+}

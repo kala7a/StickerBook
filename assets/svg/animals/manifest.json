@@ -1,0 +1,32 @@
+{
+  "id": "animals",
+  "label": "Animals",
+  "backgrounds": [
+    {"id": "farm", "label": "Farm", "src": "assets/svg/animals/backgrounds/farm.svg"},
+    {"id": "jungle", "label": "Jungle", "src": "assets/svg/animals/backgrounds/jungle.svg"},
+    {"id": "ocean", "label": "Ocean", "src": "assets/svg/animals/backgrounds/ocean.svg"},
+    {"id": "snowy", "label": "Snowy", "src": "assets/svg/animals/backgrounds/snowy.svg"}
+  ],
+  "elements": [
+    {"id": "cat", "label": "Cat", "src": "assets/svg/animals/elements/cat.svg", "defaultWidth": 99, "defaultHeight": 126},
+    {"id": "dog", "label": "Dog", "src": "assets/svg/animals/elements/dog.svg", "defaultWidth": 98, "defaultHeight": 114},
+    {"id": "rabbit", "label": "Rabbit", "src": "assets/svg/animals/elements/rabbit.svg", "defaultWidth": 64, "defaultHeight": 144},
+    {"id": "cow", "label": "Cow", "src": "assets/svg/animals/elements/cow.svg", "defaultWidth": 93, "defaultHeight": 128},
+    {"id": "pig", "label": "Pig", "src": "assets/svg/animals/elements/pig.svg", "defaultWidth": 81, "defaultHeight": 123},
+    {"id": "sheep", "label": "Sheep", "src": "assets/svg/animals/elements/sheep.svg", "defaultWidth": 76, "defaultHeight": 114},
+    {"id": "chicken", "label": "Chicken", "src": "assets/svg/animals/elements/chicken.svg", "defaultWidth": 86, "defaultHeight": 116},
+    {"id": "duck", "label": "Duck", "src": "assets/svg/animals/elements/duck.svg", "defaultWidth": 78, "defaultHeight": 115},
+    {"id": "lion", "label": "Lion", "src": "assets/svg/animals/elements/lion.svg", "defaultWidth": 105, "defaultHeight": 130},
+    {"id": "elephant", "label": "Elephant", "src": "assets/svg/animals/elements/elephant.svg", "defaultWidth": 118, "defaultHeight": 110},
+    {"id": "giraffe", "label": "Giraffe", "src": "assets/svg/animals/elements/giraffe.svg", "defaultWidth": 66, "defaultHeight": 138},
+    {"id": "monkey", "label": "Monkey", "src": "assets/svg/animals/elements/monkey.svg", "defaultWidth": 102, "defaultHeight": 115},
+    {"id": "bear", "label": "Bear", "src": "assets/svg/animals/elements/bear.svg", "defaultWidth": 82, "defaultHeight": 119},
+    {"id": "panda", "label": "Panda", "src": "assets/svg/animals/elements/panda.svg", "defaultWidth": 88, "defaultHeight": 117},
+    {"id": "penguin", "label": "Penguin", "src": "assets/svg/animals/elements/penguin.svg", "defaultWidth": 89, "defaultHeight": 107},
+    {"id": "fish", "label": "Fish", "src": "assets/svg/animals/elements/fish.svg", "defaultWidth": 137, "defaultHeight": 80},
+    {"id": "turtle", "label": "Turtle", "src": "assets/svg/animals/elements/turtle.svg", "defaultWidth": 130, "defaultHeight": 82},
+    {"id": "owl", "label": "Owl", "src": "assets/svg/animals/elements/owl.svg", "defaultWidth": 135, "defaultHeight": 115},
+    {"id": "frog", "label": "Frog", "src": "assets/svg/animals/elements/frog.svg", "defaultWidth": 115, "defaultHeight": 107},
+    {"id": "fox", "label": "Fox", "src": "assets/svg/animals/elements/fox.svg", "defaultWidth": 94, "defaultHeight": 128}
+  ]
+}

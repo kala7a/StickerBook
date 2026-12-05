@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#7FD3F0"/>
+  <rect y="180" width="800" height="420" fill="#5CC4E8"/>
+  <rect y="360" width="800" height="240" fill="#45B2DD"/>
+  <g fill="#FFFFFF" opacity="0.14"><path d="M140 0 L220 0 L120 600 L40 600 Z"/><path d="M420 0 L480 0 L420 600 L350 600 Z"/><path d="M640 0 L720 0 L760 600 L690 600 Z"/></g>
+  <circle cx="120" cy="300" r="9" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="135" cy="260" r="6" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="128" cy="225" r="4" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="690" cy="330" r="10" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="705" cy="285" r="6" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="700" cy="250" r="4" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="420" cy="120" r="6" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5"/>
+  <path d="M70 520 Q52 463 70 435 Q88 407 70 350" fill="none" stroke="#3A9D5D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M100 520 Q82 480 100 460 Q118 440 100 400" fill="none" stroke="#4CAF50" stroke-width="10" stroke-linecap="round"/>
+  <path d="M720 520 Q702 457 720 425 Q738 393 720 330" fill="none" stroke="#3A9D5D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M750 520 Q732 477 750 455 Q768 433 750 390" fill="none" stroke="#4CAF50" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#F48FB1"><rect x="610" y="430" width="12" height="90" rx="6"/><rect x="590" y="450" width="10" height="44" rx="5" transform="rotate(-30 595 472)"/><rect x="630" y="440" width="10" height="44" rx="5" transform="rotate(30 635 462)"/></g>
+  <g fill="#FFAB6B"><rect x="170" y="440" width="12" height="80" rx="6"/><rect x="152" y="456" width="10" height="40" rx="5" transform="rotate(-30 157 476)"/><rect x="190" y="450" width="10" height="40" rx="5" transform="rotate(30 195 470)"/></g>
+  <path d="M0 510 Q200 478 400 502 Q600 526 800 492 L800 600 L0 600 Z" fill="#F0D9A0" stroke="#D9BE7E" stroke-width="4"/>
+  <ellipse cx="300" cy="540" rx="40" ry="18" fill="#9AA5B1"/><ellipse cx="520" cy="550" rx="28" ry="13" fill="#B0BAC5"/>
+  <polygon points="420,532 426,546 441,546 429,555 434,569 420,560 406,569 411,555 399,546 414,546" fill="#F0892A" stroke="#C9671A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M660 560 Q670 540 680 560 Z" fill="#FCE4EC" stroke="#F48FB1" stroke-width="2"/>
+</svg>

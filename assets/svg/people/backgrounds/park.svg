@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#BEE7F7"/>
+  <circle cx="400" cy="80" r="44" fill="#FFF3B0"/><circle cx="400" cy="80" r="34" fill="#FFE57A"/>
+  <g fill="#FFFFFF" opacity="0.92"><ellipse cx="170" cy="90" rx="60" ry="24"/><ellipse cx="210" cy="76" rx="38" ry="24"/><ellipse cx="136" cy="82" rx="30" ry="18"/></g>
+  <g fill="#FFFFFF" opacity="0.92"><ellipse cx="620" cy="120" rx="48" ry="19"/><ellipse cx="652" cy="109" rx="30" ry="19"/><ellipse cx="593" cy="114" rx="24" ry="14"/></g>
+  <path d="M0 360 Q240 300 480 350 Q660 390 800 340 L800 600 L0 600 Z" fill="#A8DD7C"/>
+  <path d="M0 410 Q400 380 800 410 L800 600 L0 600 Z" fill="#8CD46A"/>
+  <rect x="98" y="370" width="24" height="90" rx="6" fill="#8A5A2B"/><circle cx="110" cy="330" r="56" fill="#6BC24A"/><circle cx="66" cy="360" r="36" fill="#5CAE3C"/><circle cx="156" cy="356" r="38" fill="#5CAE3C"/><circle cx="124" cy="296" r="30" fill="#7ED957"/>
+  <path d="M330 600 Q380 500 470 450 Q540 412 640 410 L700 410 Q580 430 520 470 Q440 520 430 600 Z" fill="#EAD7A8"/>
+  <path d="M612 418 L646 250 M740 418 L706 250" stroke="#E23B5E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M636 250 L776 250 M766 418 L770 250" stroke="#4A6FE3" stroke-width="10" stroke-linecap="round"/>
+  <path d="M672 252 L668 360 M700 252 L704 360" stroke="#8A5A2B" stroke-width="3"/>
+  <rect x="660" y="358" width="52" height="10" rx="4" fill="#FFD54A" stroke="#E8A83A" stroke-width="2"/>
+  <line x1="250" y1="470" x2="250" y2="492" stroke="#5CAE3C" stroke-width="3"/><circle cx="250" cy="470" r="8" fill="#F26FA6"/><circle cx="250" cy="470" r="3.5" fill="#FFD54A"/>
+  <line x1="290" y1="500" x2="290" y2="522" stroke="#5CAE3C" stroke-width="3"/><circle cx="290" cy="500" r="8" fill="#FFD54A"/><circle cx="290" cy="500" r="3.5" fill="#FFD54A"/>
+  <line x1="560" y1="540" x2="560" y2="562" stroke="#5CAE3C" stroke-width="3"/><circle cx="560" cy="540" r="8" fill="#F26FA6"/><circle cx="560" cy="540" r="3.5" fill="#FFD54A"/>
+  <line x1="740" y1="520" x2="740" y2="542" stroke="#5CAE3C" stroke-width="3"/><circle cx="740" cy="520" r="8" fill="#FFFFFF"/><circle cx="740" cy="520" r="3.5" fill="#FFD54A"/>
+</svg>

@@ -17,6 +17,18 @@
       "label": "Party",
       "icon": "assets/svg/party/elements/balloons.svg",
       "manifest": "assets/svg/party/manifest.json"
+    },
+    {
+      "id": "animals",
+      "label": "Animals",
+      "icon": "assets/svg/animals/elements/lion.svg",
+      "manifest": "assets/svg/animals/manifest.json"
+    },
+    {
+      "id": "people",
+      "label": "People",
+      "icon": "assets/svg/people/elements/girl.svg",
+      "manifest": "assets/svg/people/manifest.json"
     }
   ]
 }
